@@ -1,0 +1,3 @@
+Static validation: PASS.
+24 triangles removed from the root/base draw arrays; all 17,702 remaining triangles preserved exactly. 176-piece mesh-bearing hierarchy and all child geometry, pivots, indices and names unchanged. No edits to animations, Lua gameplay, collision definitions, textures or portraits. Only model and version metadata changed. SDZ and source ZIP CRC checks and byte content equality passed. Live engine validation pending.
+Offline before/after bind-pose renders inspected: both marked front inner-track protrusions are absent after the patch. 2,783 pixels changed in the same-camera comparison. All 188 piece records (176 mesh-bearing) preserved. Rendering is not a live Recoil test.

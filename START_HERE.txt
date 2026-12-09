@@ -1,0 +1,5 @@
+Redoubt v0.3.21 | Zero-K v1.14.10.3
+Install only Redoubt-v0.3.21.sdz in your usual games folder.
+Keep older SDZ files elsewhere as backups.
+In skirmish: /cheat then /give fruit_redoubt.
+Same archive for Windows and macOS. Full cross-platform regression testing pending.

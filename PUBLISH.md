@@ -1,0 +1,2 @@
+# Publishing
+Run `bash publish-draft.sh` from this folder on macOS with an authenticated GitHub CLI. This creates a draft prerelease, not a public release. Review release notes and resolve outstanding donor artwork/icon licensing before publishing. To publish: `gh release edit redoubt-v0.3.21 --repo FruitaBus/ZeroK-MacOS --draft=false --prerelease --latest=false`. No existing release or source branch is changed. The tag targets main, as the prior release did; the mod runtime source is attached separately rather than committed to main.
