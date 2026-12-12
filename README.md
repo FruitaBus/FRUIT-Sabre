@@ -1,5 +1,5 @@
-# F.R.U.I.T. Industries — Sabre / Redoubt (legacy)
+> **Development has moved.** This repository is retained for historical reference only. All future F.R.U.I.T. Industries mod development and downloads are hosted in [ZeroK-MacOS — Advanced Tanks](https://github.com/FruitaBus/ZeroK-MacOS/tree/main/Mods/Advanced-Tanks). [Download the consolidated v0.4.2 release](https://github.com/FruitaBus/ZeroK-MacOS/releases/tag/advanced-tanks-v0.4.2), targeting Zero-K v1.14.12.5. Older releases here may require obsolete dependencies. Do not install standalone packages alongside the consolidated mod.
 
-This standalone repository is no longer actively maintained. Future development is consolidated into F.R.U.I.T. Industries — Advanced Tanks. The consolidated repository is currently private and its updated release is not yet publicly available. Existing release downloads and Redoubt files are retained for historical purposes; they may require older Zero-K versions. Do not install standalone packages alongside Advanced Tanks.
+# F.R.U.I.T. Industries — Sabre / Redoubt (legacy)
 
 See RELEASE_NOTES.md and Git history for historical documentation.
